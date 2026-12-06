@@ -1,17 +1,16 @@
 {
  "package": "uz.madrasa.ilova",
- "version": "0.6.3-sinov.3",
- "versionCode": 60303,
+ "version": "0.6.3-sinov.4",
+ "versionCode": 60304,
  "kanal": "sinov",
- "date": "2026-11-15",
+ "date": "2026-12-06",
  "notes": [
-  "Sinov 0.6.3-sinov.3: Shifohiyya — mustaqil audit (Fable): o'zbekcha qatlamda qolgan imlo xatolari va bir xil bo'lmagan atamalar tuzatildi (музоъаф, музориъ, наҳй, Хадича va b.), izohlardagi lotincha so'zlar o'zbekchalashtirildi, tor ekranda jadval sig'adigan bo'ldi",
-  "arabcha matn o'zgarmagan"
+  "Tafsir guruhi — Tafsir al-Jaloloyn, Fotiha"
  ],
  "native": 1,
  "veb": {
-  "versiya": "0.6.3-sinov.3",
-  "versionCode": 60303,
+  "versiya": "0.6.3-sinov.4",
+  "versionCode": 60304,
   "min_native": 1,
   "guruhlar": {
    "kitob-aqida": {
@@ -43,6 +42,12 @@
     "url": "https://github.com/ushaushanimagap-dev/madrasa-planshet-relizlar/releases/download/veb-0.6.1-sinov.1/kitob-hidoyat-e045cb92d898.zip",
     "zip_sha256": "6c5d242608476aaf94d9e176e67dd1060aae0e1fe986f7fc6624fc794115e267",
     "hajm": 610165
+   },
+   "kitob-jaloloyn": {
+    "sha256": "2eeb74c10e7efdc002010b06780942b6194cc400cde9eab06d4b3bbdc0663fe7",
+    "url": "https://github.com/ushaushanimagap-dev/madrasa-planshet-relizlar/releases/download/veb-0.6.3-sinov.4/kitob-jaloloyn-2eeb74c10e7e.zip",
+    "zip_sha256": "1274bbd6b6f3999ea51551a48ecf4d8671f6f146128bb830953e8f6c65394d4e",
+    "hajm": 4752
    },
    "kitob-mabda": {
     "sha256": "57480a3f0522c7de40575a6087925120f490e2bb5a19515a101e779e6b97e964",
@@ -129,10 +134,10 @@
     "hajm": 233289
    },
    "kitob-shifohiyya": {
-    "sha256": "2fc4816a5122f201e2a6e511840943e83d1bce128532001545c3ca78c751e796",
-    "url": "https://github.com/ushaushanimagap-dev/madrasa-planshet-relizlar/releases/download/veb-0.6.3-sinov.3/kitob-shifohiyya-2fc4816a5122.zip",
-    "zip_sha256": "690a5535ed8096a831cd45990ccc7e80d115b90dd48dc2c57e41b1077882aa7c",
-    "hajm": 685547
+    "sha256": "1588ced5b1a52619f5f485ca94c697533c8467641e1b7a2c19901669fbc29fb8",
+    "url": "https://github.com/ushaushanimagap-dev/madrasa-planshet-relizlar/releases/download/veb-0.6.2-sinov.1/kitob-shifohiyya-1588ced5b1a5.zip",
+    "zip_sha256": "22872f5e1e0396caf3df4b5ee799038b845236fc4072098b86d0be4b8220411d",
+    "hajm": 685706
    },
    "kitob-tahoviya": {
     "sha256": "4551bc9cfdcdd6367d111efd9bcd0fecf1af25ddba7a87930da07d5e9eed65f4",
@@ -183,16 +188,16 @@
     "hajm": 1157694
    },
    "qobiq": {
-    "sha256": "be1adeb051882ecc4493341b435ea1ea8413770d165707014189c0603785b4f6",
-    "url": "https://github.com/ushaushanimagap-dev/madrasa-planshet-relizlar/releases/download/veb-0.6.3-sinov.3/qobiq-be1adeb05188.zip",
-    "zip_sha256": "db636b8f00aa8394abd9ec2c0281ba2d19c9f9aa96b63c5b8022ac4f954ebf62",
-    "hajm": 65110
+    "sha256": "8703e1c76b224ef8a33b4d425a42c7a61db3a67887cef7bee6c6fd952c2cce3f",
+    "url": "https://github.com/ushaushanimagap-dev/madrasa-planshet-relizlar/releases/download/veb-0.6.3-sinov.4/qobiq-8703e1c76b22.zip",
+    "zip_sha256": "b31f2dee27a6c6fdbdcb2fdf3a08f83f3ed2bcfa999aae03a19307fb85fec0d9",
+    "hajm": 65187
    },
    "shrift": {
-    "sha256": "d77390d014d523e3059a37cdf90001f6dc6a96c108ab6cded723acc619083951",
-    "url": "https://github.com/ushaushanimagap-dev/madrasa-planshet-relizlar/releases/download/veb-0.6.1-sinov.1/shrift-d77390d014d5.zip",
-    "zip_sha256": "edb7e743b55fc15a1abaa9d6f3ff1689c6dc09ef7df5833b65f0d87833ef5905",
-    "hajm": 3738238
+    "sha256": "78ab2adbee58b049dd30f9bc8cc64bac369928cb864dc7bfa4094294463bfe3a",
+    "url": "https://github.com/ushaushanimagap-dev/madrasa-planshet-relizlar/releases/download/veb-0.6.3-sinov.4/shrift-78ab2adbee58.zip",
+    "zip_sha256": "605373e5c3f9d58e9229c9c34c3140ec003421855bd1f00adc45c5e32f783052",
+    "hajm": 3739776
    }
   }
  }
